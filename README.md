@@ -17,7 +17,7 @@ It uses Claude's Gmail connector, so there is no Google Cloud setup.
 
 ## Protect senders
 
-To keep some senders' mail from being archived or trashed, put a `whitelist.json` in the folder you start Claude Code in:
+To keep some senders' mail out of the trash, and everything but their ads in the inbox, put a `whitelist.json` in the folder you start Claude Code in:
 
 ```json
 {"whitelist": ["bank.example", "someone@mail.example"]}
